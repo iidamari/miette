@@ -1458,3 +1458,203 @@ button:focus-visible {
   outline: 2px solid #51463F;
   outline-offset: 4px;
 }
+/* MIETTE AI PAGE */
+
+.ai-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 30px;
+  background: #E8DFD1;
+}
+
+.ai-magazine {
+  width: 100%;
+}
+
+.ai-left-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ai-label {
+  position: absolute;
+  top: 35px;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #51463F;
+}
+
+.ai-title {
+  font-family: 'Italianno', cursive;
+  font-size: 110px;
+  color: #29251F;
+  margin: 0;
+}
+
+.ai-subtitle {
+  font-family: 'Italianno', cursive;
+  font-size: 25px;
+  color: #66594E;
+}
+
+.ai-chat {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  height: 480px;
+  text-align: left;
+}
+
+.ai-chat-heading {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.ai-chat-heading > p {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.ai-chat-heading h2 {
+  font-family: 'Italianno', cursive;
+  font-size: 37px;
+}
+
+.ai-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  scrollbar-width: thin;
+}
+
+.ai-message {
+  max-width: 90%;
+  padding: 12px 15px;
+  border-radius: 3px;
+}
+
+.ai-assistant-message {
+  align-self: flex-start;
+  background: #F0E9DF;
+}
+
+.ai-user-message {
+  align-self: flex-end;
+  background: #E5D9CA;
+}
+
+.ai-message-label {
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: #81776C;
+}
+
+.ai-message p {
+  font-size: 11px;
+  line-height: 1.8;
+  margin: 5px 0 0;
+  white-space: pre-wrap;
+}
+
+.ai-thinking {
+  font-size: 11px;
+  color: #81776C;
+  font-style: italic;
+}
+
+.ai-input-form {
+  display: flex;
+  border-bottom: 1px solid #C8B9A7;
+  margin-top: 12px;
+}
+
+.ai-input-form input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 13px 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  color: #51463F;
+}
+
+.ai-input-form button {
+  background: transparent;
+  border: none;
+  color: #66594E;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.ai-input-form button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.ai-error {
+  font-size: 10px;
+  color: #A66D63;
+  text-align: center;
+}
+
+.ai-navigation {
+  position: absolute;
+  bottom: 55px;
+  display: flex;
+  justify-content: center;
+  gap: 17px;
+}
+
+.ai-navigation a {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #51463F;
+}
+
+.ai-navigation a.active {
+  border-bottom: 1px solid #66594E;
+}
+
+@media (max-width: 650px) {
+  .ai-page {
+    padding: 16px;
+  }
+
+  .ai-magazine {
+    display: flex;
+    flex-direction: column;
+    min-height: 900px;
+  }
+
+  .ai-left {
+    min-height: 230px;
+  }
+
+  .ai-right {
+    min-height: 570px;
+    padding: 25px 15px;
+  }
+
+  .ai-title {
+    font-size: 80px;
+  }
+
+  .ai-chat {
+    height: 470px;
+  }
+
+  .ai-navigation {
+    position: static;
+    flex-wrap: wrap;
+    margin-top: 25px;
+  }
+}
