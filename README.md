@@ -100,4 +100,4 @@ Iida Kokkoniemi
 
 ## Project Status
 
-Miette is an ongoing development project. The frontend and AI chat interface have been implemented, and the backend structure is in place. The Gemini API connection and frontend-backend integration are still being tested.
+Miette is an ongoing development project. The AI chat (React, Express, Google Gemini API) works locally. I have also built a command-line prototype of an agent that uses tools to search for recipes (`server/apuri.mjs`). Next steps are connecting the agent to the chat and deploying the backend.

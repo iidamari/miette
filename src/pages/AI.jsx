@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Send, Sparkles } from "lucide-react";
+import ReactMarkdown from "react-markdown";
 
 const API_URL = "http://localhost:3001/api/chat";
 
@@ -139,7 +140,7 @@ function AI() {
                     {message.role === "user" ? "YOU" : "MIETTE"}
                   </span>
 
-                  <p>{message.content}</p>
+                 <ReactMarkdown>{message.content}</ReactMarkdown>
                 </div>
               ))}
 
